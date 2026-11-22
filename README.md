@@ -78,7 +78,8 @@
 |  | 스마트소프트웨어학과 구름 AI 해커톤 2회 - **우수상** |
 |  | STDev Science Hackathon 2026 참가 |
 |  | 스마트소프트웨어학과 구름 AI 해커톤 1회 참가 |
-| 👥 커뮤니티 & 컨퍼런스 | Open Source Summit Korea 2026 참가 |
+| 👥 커뮤니티 & 컨퍼런스 | 2026 AWS COMMUITY DAY SEOUL 참가 |
+|  | Open Source Summit Korea 2026 참가 |
 |  | GNP 2026 참가 |
 
 </details>
