@@ -158,7 +158,7 @@
 
 ### 💬 Let's Connect!
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://junlee0507.notion.site/19affb418f6780ccb652e74a5c355cbb)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://hp657-portfolio.duckdns.org/)
 [![Email](https://img.shields.io/badge/Email-junlee5070%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:junlee5070@gmail.com)
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=HP657&color=blueviolet)
